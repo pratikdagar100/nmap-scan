@@ -1,0 +1,116 @@
+Host discovery disabled (-Pn). All addresses will be marked 'up' and scan times may Starting Nmap 7.97 ( https://nmap.org ) at 2025-08-11 12:10 +0530
+NSE: Loaded 158 scripts for scanning.
+NSE: Script Pre-scanning.
+Initiating NSE at 12:10
+Completed NSE at 12:10, 0.00s elapsed
+Initiating NSE at 12:10
+Completed NSE at 12:10, 0.00s elapsed
+Initiating NSE at 12:10
+Completed NSE at 12:10, 0.00s elapsed
+Initiating Parallel DNS resolution of 1 host. at 12:10
+Completed Parallel DNS resolution of 1 host. at 12:10, 1.53s elapsed
+Initiating SYN Stealth Scan at 12:10
+Scanning SGTC-HP9.sgtu.local (10.20.18.112) [1000 ports]
+Discovered open port 139/tcp on 10.20.18.112
+Discovered open port 445/tcp on 10.20.18.112
+Discovered open port 3389/tcp on 10.20.18.112
+Discovered open port 135/tcp on 10.20.18.112
+Discovered open port 5900/tcp on 10.20.18.112
+Discovered open port 8083/tcp on 10.20.18.112
+Completed SYN Stealth Scan at 12:10, 0.90s elapsed (1000 total ports)
+Initiating Service scan at 12:10
+Scanning 6 services on SGTC-HP9.sgtu.local (10.20.18.112)
+Completed Service scan at 12:11, 11.07s elapsed (6 services on 1 host)
+Initiating OS detection (try #1) against SGTC-HP9.sgtu.local (10.20.18.112)
+Retrying OS detection (try #2) against SGTC-HP9.sgtu.local (10.20.18.112)
+Retrying OS detection (try #3) against SGTC-HP9.sgtu.local (10.20.18.112)
+Retrying OS detection (try #4) against SGTC-HP9.sgtu.local (10.20.18.112)
+Retrying OS detection (try #5) against SGTC-HP9.sgtu.local (10.20.18.112)
+Initiating Traceroute at 12:11
+Completed Traceroute at 12:11, 0.02s elapsed
+Initiating Parallel DNS resolution of 1 host. at 12:11
+Completed Parallel DNS resolution of 1 host. at 12:11, 2.03s elapsed
+NSE: Script scanning 10.20.18.112.
+Initiating NSE at 12:11
+Completed NSE at 12:11, 25.04s elapsed
+Initiating NSE at 12:11
+NSOCK ERROR [66.6200s] poll_loop(): nsock_loop error 10022: An invalid argument was NSE: Script Engine Scan Aborted.
+An error was thrown by the engine: C:\Program Files (x86)\Nmap/nse_main.lua:1078: a stack traceback:
+[C]: in function 'nmap.socket.loop'
+C:\Program Files (x86)\Nmap/nse_main.lua:1078: in upvalue 'run'
+C:\Program Files (x86)\Nmap/nse_main.lua:1488: in function <C:\Program Files [C]: in ?
+Nmap scan report for SGTC-HP9.sgtu.local (10.20.18.112)
+Host is up (0.0070s latency).
+Not shown: 994 closed tcp ports (reset)
+PORT STATE SERVICE VERSION
+135/tcp open msrpc Microsoft Windows RPC
+139/tcp open netbios-ssn Microsoft Windows netbios-ssn
+445/tcp open microsoft-ds?
+3389/tcp open ms-wbt-server
+| rdp-ntlm-info:
+| Target_Name: SGTU
+| NetBIOS_Domain_Name: SGTU
+| NetBIOS_Computer_Name: SGTE-LABPY04
+| DNS_Domain_Name: sgtu.local
+| DNS_Computer_Name: SGTE-LABPY04.sgtu.local
+| DNS_Tree_Name: sgtu.local
+| Product_Version: 10.0.26100
+|_ System_Time: 2025-08-11T06:36:57+00:00
+5900/tcp open vnc RealVNC Enterprise (protocol 4.1)
+| vnc-info:
+| Protocol version: 004.001
+| Security types:
+|_ VNC Authentication (2)
+8083/tcp open http Jetty 12.0.12
+|_http-title: Site doesn't have a title (text/html;charset=utf-8).
+|_http-server-header: Jetty(12.0.12)
+|_http-favicon: Unknown favicon MD5: 23E8C7BD78E8CD826C5A6073B15068B1
+| http-robots.txt: 1 disallowed entry
+|_/
+1 service unrecognized despite returning data. If you know the service/version, please SF-Port3389-TCP:V=7.97%I=7%D=8/11%Time=68999085%P=i686-pc-windows-windows%
+SF:r(TerminalServerCookie,13,"\x03\0\0\x13\x0e\xd0\0\0\x124\0\x02\?\x08\0\
+SF:x02\0\0\0");
+No exact OS matches for host (If you know what OS is running on it, see https://nmap.TCP/IP fingerprint:
+OS:SCAN(V=7.97%E=4%D=8/11%OT=135%CT=1%CU=38376%PV=Y%DS=2%DC=T%G=Y%TM=689990
+OS:AD%P=i686-pc-windows-windows)SEQ(SP=104%GCD=1%ISR=10B%TI=I%CI=I%II=I%SS=
+OS:S%TS=A)SEQ(SP=105%GCD=1%ISR=10B%TI=I%CI=I%II=I%SS=S%TS=A)SEQ(SP=107%GCD=
+OS:2%ISR=109%TI=I%CI=I%II=I%SS=S%TS=A)SEQ(SP=FA%GCD=1%ISR=104%TI=I%CI=I%II=
+OS:I%SS=S%TS=A)SEQ(SP=FF%GCD=2%ISR=105%TI=I%CI=I%II=I%SS=S%TS=A)OPS(O1=M5B4
+OS:NW8ST11%O2=M5B4NW8ST11%O3=M5B4NW8NNT11%O4=M5B4NW8ST11%O5=M5B4NW8ST11%O6=
+OS:M5B4ST11)WIN(W1=FFFF%W2=FFFF%W3=FFFF%W4=FFFF%W5=FFFF%W6=FFFF)ECN(R=Y%DF=
+OS:Y%T=80%W=FFFF%O=M5B4NW8NNS%CC=N%Q=)T1(R=Y%DF=Y%T=80%S=O%A=S+%F=AS%RD=0%Q
+OS:=)T2(R=Y%DF=Y%T=80%W=0%S=Z%A=S%F=AR%O=%RD=0%Q=)T3(R=N)T4(R=Y%DF=Y%T=80%W
+OS:=0%S=A%A=O%F=R%O=%RD=0%Q=)T5(R=Y%DF=Y%T=80%W=0%S=Z%A=S+%F=AR%O=%RD=0%Q=)
+OS:T6(R=Y%DF=Y%T=80%W=0%S=A%A=O%F=R%O=%RD=0%Q=)T7(R=Y%DF=Y%T=80%W=0%S=Z%A=S
+OS:+%F=AR%O=%RD=0%Q=)U1(R=Y%DF=N%T=80%IPL=164%UN=0%RIPL=G%RID=G%RIPCK=G%RUC
+OS:K=G%RUD=G)IE(R=Y%DFI=N%T=80%CD=Z)
+Uptime guess: 4.132 days (since Thu Aug 7 09:01:58 2025)
+Network Distance: 2 hops
+TCP Sequence Prediction: Difficulty=261 (Good luck!)
+IP ID Sequence Generation: Incremental
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+Host script results:
+| smb2-time:
+| date: 2025-08-11T06:36:57
+|_ start_date: N/A
+| smb2-security-mode:
+| 3.1.1:
+|_ Message signing enabled but not required
+| nbstat: NetBIOS name: SGTE-LABPY04, NetBIOS user: <unknown>, NetBIOS MAC: 9c:7b:ef:| Names:
+| SGTE-LABPY04<20> Flags: <unique><active>
+| SGTE-LABPY04<00> Flags: <unique><active>
+|_ SGTU<00> Flags: <group><active>
+TRACEROUTE (using port 53/tcp)
+HOP RTT ADDRESS
+1 8.00 ms 10.20.32.1
+2 9.00 ms SGTC-HP9.sgtu.local (10.20.18.112)
+NSE: Script Post-scanning.
+Initiating NSE at 12:11
+NSOCK ERROR [66.6430s] poll_loop(): nsock_loop error 10022: An invalid argument was NSE: Script Engine Scan Aborted.
+An error was thrown by the engine: C:\Program Files (x86)\Nmap/nse_main.lua:1078: a stack traceback:
+[C]: in function 'nmap.socket.loop'
+C:\Program Files (x86)\Nmap/nse_main.lua:1078: in upvalue 'run'
+C:\Program Files (x86)\Nmap/nse_main.lua:1488: in function <C:\Program Files [C]: in ?
+Read data files from: C:\Program Files (x86)\Nmap
+OS and Service detection performed. Please report any incorrect results at https://Nmap done: 1 IP address (1 host up) scanned in 66.65 seconds
+Raw packets sent: 1106 (52.458KB) | Rcvd: 1173 (51.814KB)
